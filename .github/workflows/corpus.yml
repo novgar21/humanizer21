@@ -39,7 +39,7 @@ jobs:
         run: python3 -m pip install --quiet uv==0.11.32
       - name: Run the corpus
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.HUMANIZER21_ANT_KEY }}
           VARIANT: ${{ inputs.variant || 'skill' }}
           RUNS: ${{ inputs.runs || '3' }}
           CASES: ${{ inputs.cases }}

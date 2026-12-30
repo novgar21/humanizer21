@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.6
+
+From the paid corpus run of 1.2.4, where the model broke rules it already had:
+
+- `references/turkmen-tells.md` names `agaçyň gabygy → agajyň gabygy` and `howzynda → howzunda` among the slips models make most often; the checklist in `references/orthography.md` gives `agajyň` and `howzunda` as examples.
+
 ## 1.2.5
 
 From the paid corpus run of 1.2.4, which failed some correct answers:

@@ -441,6 +441,8 @@ def check_numbers(text, masked, findings):
             if i == 1 and low in ("gowrak", "artyk") and re.match(r"(müň|million|milliard|ýüz)(den|dan)$",
                                                                  norm_lower(words[0].group(0))):
                 continue
+            if re.match(r"ýaş(a|da|dan|ly|yna|ynda|yndan|yndaky)$", low):
+                break  # an age, not a noun: 25 ýaşa ýetmedik gyzlar
             if (low in PLURAL_OK_AFTER_NUMBER or low in NUMBER_WORDS or low in PHRASE_BREAKERS
                     or re.sub(r"(y|i|sy|si|a|e|da|de|dan|den|yň|iň)$", "", low) in MEASURE_WORDS):
                 break
@@ -453,6 +455,8 @@ def check_numbers(text, masked, findings):
                     break
                 if soft and not re.search(r"(lary|leri)$", low):
                     break
+                if i > 0 and norm_lower(words[i - 1].group(0)) == "zaman" and re.search(r"(lary|leri)$", low):
+                    break  # häzirki zaman kompýuterleri: the -i of häzirki zaman, not a plural after the number
                 if (low in PLURAL_COMPOUND_HEADS and re.search(r"(y|i)$", norm_lower(nxt))
                         and not re.search(r"(dy|di)$", norm_lower(nxt))
                         and not masked[m.end() + w.end():m.end() + words[i + 1].start()].strip()):

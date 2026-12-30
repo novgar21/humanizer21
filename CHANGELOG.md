@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.5
+
+From the paid corpus run of 1.2.4, which failed some correct answers:
+
+- `barla.py` no longer flags a plural after a number when the number is an age (`25 ýaşa ýetmedik gyzlar`, `12 ýaşdan uly gyzlar`) or when the noun takes the `-i` of `häzirki zaman` (`12 sany häzirki zaman kompýuterleri`).
+- The `Olary` check in `hasabat-yazgysy` matches only the whole word, so `Olaryň` passes.
+- `terjime-mary` accepts `12 altyn medal` next to `12-si altyn`.
+
 ## 1.2.4
 
 From a manual check of 1.2.3 against the corpus:

@@ -57,8 +57,8 @@ The full table is in `morphology.md`, section 14.
 - `e` for `ä` in front suffixes: `gelýer → gelýär`, `tizrek → tizräk`, `şäherdeki → şäherdäki`.
 - `n` for `ň`: `Türkmenistanyn → Türkmenistanyň`, `menin → meniň`, `son → soň`.
 - Wrong harmony in suffixes: `kompýuterlar → kompýuterler`, `kitaplerde → kitaplarda`.
-- Missing consonant change: `kitapy → kitaby`, `agaçy → agajy`, `maksatyny → maksadyny`.
-- Missing dropped vowel: `oguly → ogly`, `agyzy → agzy`.
+- Missing consonant change: `kitapy → kitaby`, `agaçy → agajy`, `agaçyň gabygy → agajyň gabygy`, `maksatyny → maksadyny`. Models miss it most often in the genitive.
+- Missing dropped vowel: `oguly → ogly`, `agyzy → agzy`. After a dropped `u` the suffix vowel is `u`: `howzynda → howzunda`, `howzyny → howzuny`, `oglynyň → oglunyň`. Models get this wrong even when they know the rule.
 - Cyrillic letters hidden inside Latin words (`а`, `е`, `о`, `р`, `с` look identical). `barla.py` finds them.
 
 ## 3. Russian and English calques

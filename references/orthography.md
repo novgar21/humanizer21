@@ -215,8 +215,8 @@ Break between syllables (`baý-dak`, `de-mir-çi`); never split a one-syllable w
 2. `y` vs `ý`: `ýol`, `ýyl`, `gelýär`, `baý`.
 3. `ä` in front suffixes: `-ýär`, `-räk`, `-däki`.
 4. Suffix harmony with the last vowel of the stem: `kitaplar`, `öýlerde`, `kompýuterler`.
-5. `k p t ç → g b d j` where required (`kitaby`, `agajy`), not after short one-syllable stems (`itiň`) or `-at/-et` loans (`hökümeti`).
-6. Dropped vowels: `agzy`, `ogly`, `burny`, `ýaşaýşy`.
+5. `k p t ç → g b d j` where required (`kitaby`, `agajy`, `agajyň`), not after short one-syllable stems (`itiň`) or `-at/-et` loans (`hökümeti`).
+6. Dropped vowels: `agzy`, `ogly`, `burny`, `ýaşaýşy`; after a dropped `u` the suffix keeps `u`: `howzunda`, `oglunyň`.
 7. `o`/`ö` only in the first syllable of simple words: `oglan`, `börek`.
 8. Hyphen with particles, abbreviations and ordinals: `bolsa-da`, `ABŞ-nyň`, `6-njy`.
 9. Generic geographic word lowercase: `Aşgabat şäheri`.

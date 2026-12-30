@@ -107,6 +107,8 @@ class TestGradeAllowances(unittest.TestCase):
         import grade
         self.assertTrue(grade.found(r"re:\bi[cç]in\b", "siz için"))
         self.assertFalse(grade.found(r"re:\bi[cç]in\b", "öýüň içinde"))
+        self.assertTrue(grade.found(r"re:\bOlary\b", "Olary jemi 120 müň gezek görüldi."))
+        self.assertFalse(grade.found(r"re:\bOlary\b", "Olaryň 35 göterimi ýaşlar."))
 
     def test_comma_separated_cases(self):
         tmp = tempfile.mkdtemp()

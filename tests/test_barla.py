@@ -193,6 +193,12 @@ class TestNumbers(unittest.TestCase):
                  if f["category"] == "plural-after-number"]
         self.assertEqual(found, ["mikrofonlar", "kompýuterler"])
         self.assertNotIn("plural-after-number", cats("5 ýyldan bäri adamlar gelýär."))
+        self.assertNotIn("plural-after-number", cats("12 sany häzirki zaman kompýuterleri ornaşdyryldy."))
+
+    def test_age_after_number_ends_the_phrase(self):
+        self.assertNotIn("plural-after-number", cats("Olaryň 1 200-si 25 ýaşa ýetmedik gyzlar."))
+        self.assertNotIn("plural-after-number", cats("18 ýaşly ýigitler we 12 ýaşdan uly gyzlar okaýar."))
+        self.assertIn("plural-after-number", cats("25 gyzlar geldi."))
 
     def test_plural_after_number_with_long_phrase(self):
         found = [f["text"] for f in barla.run(
